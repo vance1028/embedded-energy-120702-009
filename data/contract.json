@@ -1,0 +1,47 @@
+{
+  "dma": {
+    "halves": 2,
+    "halfBytes": 64,
+    "descriptors": [
+      [
+        0,
+        2,
+        32
+      ],
+      [
+        64,
+        2,
+        64
+      ]
+    ]
+  },
+  "display": {
+    "buckets": [
+      [
+        0,
+        7
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        16,
+        23
+      ],
+      [
+        24,
+        31
+      ]
+    ],
+    "frame": 19,
+    "range": 2
+  },
+  "export": {
+    "windowBytes": 70,
+    "acceptSubset": true
+  },
+  "continuous": {
+    "acceptGap": true
+  }
+}

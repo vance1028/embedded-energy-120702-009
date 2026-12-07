@@ -1,0 +1,16 @@
+{
+  "ram": 128,
+  "flash": 64,
+  "page": 16,
+  "regs": {
+    "half": 0,
+    "generation": 2,
+    "remaining": 32,
+    "frame": 19,
+    "trigger": 30
+  },
+  "clear": [],
+  "sector": 32,
+  "storageType": "nor",
+  "retainRamBytes": 0
+}

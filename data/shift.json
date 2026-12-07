@@ -1,0 +1,83 @@
+{
+  "events": [
+    {
+      "at": 8,
+      "device": "dma",
+      "fields": {
+        "half": 0,
+        "generation": 2,
+        "remaining": 0
+      }
+    },
+    {
+      "at": 12,
+      "device": "screen",
+      "fields": {
+        "actual": 19,
+        "requested": 20
+      }
+    },
+    {
+      "at": 17,
+      "device": "touch",
+      "fields": {
+        "frame": 19,
+        "pixel": 2,
+        "sequence": 41
+      }
+    },
+    {
+      "at": 22,
+      "device": "dma",
+      "fields": {
+        "half": 1,
+        "generation": 2,
+        "remaining": 40
+      }
+    },
+    {
+      "at": 26,
+      "device": "screen",
+      "fields": {
+        "actual": 20
+      }
+    },
+    {
+      "at": 34,
+      "device": "export",
+      "fields": {
+        "requested": 0,
+        "receivedBytes": 16
+      }
+    },
+    {
+      "at": 41,
+      "device": "dma",
+      "fields": {
+        "half": 0,
+        "generation": 3,
+        "remaining": 64
+      }
+    }
+  ],
+  "requests": [
+    {
+      "id": "mark",
+      "at": 18,
+      "frame": 19,
+      "touch": 41,
+      "includeRaw": true
+    },
+    {
+      "id": "live",
+      "at": 20,
+      "allowsGap": true
+    },
+    {
+      "id": "take",
+      "at": 37,
+      "mark": 41,
+      "radius": 10
+    }
+  ]
+}
