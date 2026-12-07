@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>便携示波表 · DMA 双缓冲与屏注交付模拟</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <div>
+        <h1>便携示波表 · DMA 双缓冲交付模拟</h1>
+        <p class="subtitle">教学负载大电流 · 抽取显示 · 屏注候选范围 · 全分辨导出回执 · 缺段同意</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span id="connStatus" class="conn" role="status">连接中…</span>
+      <button id="btnDemo" class="btn btn-accent" type="button">▶ 载入班次脚本（mark-41 全流程）</button>
+      <button id="btnLive" class="btn" type="button">延长实时显示</button>
+      <button id="btnTrigger" class="btn btn-primary" type="button">⟳ 新触发（取得新内存）</button>
+    </div>
+  </header>
+
+  <section id="statStrip" class="stat-strip" aria-label="板卡与缓冲状态"></section>
+
+  <main class="grid">
+    <section class="card span-2" aria-labelledby="screenTitle">
+      <div class="card-head">
+        <h2 id="screenTitle">屏上帧 · 抽取波形（保留原样点索引 / 量程 / 触发位置）</h2>
+        <div class="frame-picker" id="framePicker" role="tablist" aria-label="选择屏扫描版本"></div>
+      </div>
+      <div id="frameChart" class="chart-wrap"></div>
+      <div class="chart-legend" id="frameLegend"></div>
+
+      <h3 class="subhead">触摸命中网格（像素落在桶边界时保存全部候选原始范围）</h3>
+      <div id="touchGrid"></div>
+
+      <h3 class="subhead">板卡 RAM 原始样点（128B = 两个 64B DMA 半区）与标记/导出区间</h3>
+      <div id="ramChart" class="chart-wrap"></div>
+    </section>
+
+    <section class="card" aria-labelledby="marksTitle">
+      <div class="card-head">
+        <h2 id="marksTitle">屏上注记（只增来源）</h2>
+        <button id="btnRefresh" class="btn btn-ghost" type="button">刷新</button>
+      </div>
+      <div id="marksList" class="mark-list"></div>
+    </section>
+
+    <section class="card" aria-labelledby="claimTitle">
+      <div class="card-head"><h2 id="claimTitle">同一笔标记的领取答案</h2></div>
+      <div id="claimPanel" class="claim-panel">
+        <p class="empty">选择左侧一笔注记，或运行班次脚本后查看 mark-41 依据<strong>真实描述符回读 · 屏扫描版本 · 导出回执</strong>拼出的具体范围。</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="exportTitle">
+      <div class="card-head"><h2 id="exportTitle">导出办理与缺段同意</h2></div>
+      <div id="exportPanel">
+        <p class="empty">先选择一笔标记。</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="gapTitle">
+      <div class="card-head"><h2 id="gapTitle">缺段 / 租约台账</h2></div>
+      <div id="gapList" class="gap-list"></div>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

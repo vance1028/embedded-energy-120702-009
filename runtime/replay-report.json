@@ -1,0 +1,1435 @@
+{
+  "title": "DMA 双缓冲示波表 — 缓冲与显示交付场景回放",
+  "generatedAt": "2026-12-07T22:00:05.198Z",
+  "dataDir": "/workspace/data",
+  "strategy": "subrange",
+  "board": {
+    "port": 34409,
+    "boot": 1
+  },
+  "timelineSteps": [
+    {
+      "at": 8,
+      "type": "event:dma",
+      "output": {
+        "at": 8,
+        "device": "dma",
+        "fields": {
+          "half": 0,
+          "generation": 2,
+          "remaining": 0
+        },
+        "readback": {
+          "half": 0,
+          "generation": 2,
+          "remaining": 0
+        },
+        "descriptor": {
+          "dialect": "new",
+          "halfIndex": 0,
+          "start": 0,
+          "generation": 2,
+          "remaining": 0,
+          "capacity": 64,
+          "completed": {
+            "from": 0,
+            "to": 64,
+            "count": 64
+          },
+          "ramInterval": {
+            "offset": 0,
+            "length": 64
+          }
+        }
+      }
+    },
+    {
+      "at": 12,
+      "type": "event:screen",
+      "output": {
+        "at": 12,
+        "device": "screen",
+        "fields": {
+          "actual": 19,
+          "requested": 20
+        },
+        "pendingPage": {
+          "frame": 20,
+          "at": 12
+        },
+        "readbackFrame": 19,
+        "frameVersion": 19
+      }
+    },
+    {
+      "at": 17,
+      "type": "event:touch",
+      "output": {
+        "sequence": 41,
+        "at": 17,
+        "frameVersion": 19,
+        "pixel": 2,
+        "mappedRawCoordinate": 8,
+        "candidates": [
+          {
+            "bucketIndex": 0,
+            "rawRange": [
+              0,
+              7
+            ],
+            "pixelSpan": [
+              0,
+              2
+            ],
+            "onBoundary": true,
+            "reason": "touch-on-bucket-boundary"
+          },
+          {
+            "bucketIndex": 1,
+            "rawRange": [
+              8,
+              15
+            ],
+            "pixelSpan": [
+              2,
+              4
+            ],
+            "onBoundary": true,
+            "reason": "touch-on-bucket-boundary"
+          }
+        ],
+        "candidateRanges": [
+          [
+            0,
+            7
+          ],
+          [
+            8,
+            15
+          ]
+        ],
+        "unionRanges": [
+          [
+            0,
+            15
+          ]
+        ]
+      }
+    },
+    {
+      "at": 18,
+      "type": "request:mark",
+      "output": {
+        "mark": {
+          "id": "mark-41",
+          "sequence": 41,
+          "kind": "annotation",
+          "at": 18,
+          "requestId": "mark",
+          "includeRaw": true,
+          "operator": "operator",
+          "source": {
+            "frameVersion": 19,
+            "touchSequence": 41,
+            "pixel": 2,
+            "mappedRawCoordinate": 8
+          },
+          "scan": {
+            "frame": {
+              "version": 19,
+              "window": [
+                0,
+                32
+              ],
+              "range": 2,
+              "trigger": {
+                "index": 30,
+                "relative": 0.9375,
+                "inWindow": true
+              },
+              "buckets": [
+                {
+                  "index": 0,
+                  "rawRange": [
+                    0,
+                    7
+                  ],
+                  "peak": 77
+                },
+                {
+                  "index": 1,
+                  "rawRange": [
+                    8,
+                    15
+                  ],
+                  "peak": 17
+                },
+                {
+                  "index": 2,
+                  "rawRange": [
+                    16,
+                    23
+                  ],
+                  "peak": 0
+                },
+                {
+                  "index": 3,
+                  "rawRange": [
+                    24,
+                    31
+                  ],
+                  "peak": 0
+                }
+              ]
+            },
+            "scanVersionEvidence": {
+              "boundFrame": 19,
+              "screenTelemetry": [
+                {
+                  "at": 12,
+                  "fields": {
+                    "actual": 19,
+                    "requested": 20
+                  },
+                  "readbackFrame": 19
+                }
+              ],
+              "pendingPage": {
+                "frame": 20,
+                "at": 12
+              },
+              "rule": "触摸绑定其报告携带的扫描帧版本；翻页命令的 requested 版本不得改写该绑定"
+            }
+          },
+          "touchResolution": {
+            "candidates": [
+              {
+                "bucketIndex": 0,
+                "rawRange": [
+                  0,
+                  7
+                ],
+                "pixelSpan": [
+                  0,
+                  2
+                ],
+                "onBoundary": true,
+                "reason": "touch-on-bucket-boundary"
+              },
+              {
+                "bucketIndex": 1,
+                "rawRange": [
+                  8,
+                  15
+                ],
+                "pixelSpan": [
+                  2,
+                  4
+                ],
+                "onBoundary": true,
+                "reason": "touch-on-bucket-boundary"
+              }
+            ],
+            "candidateRanges": [
+              [
+                0,
+                7
+              ],
+              [
+                8,
+                15
+              ]
+            ],
+            "unionRanges": [
+              [
+                0,
+                15
+              ]
+            ]
+          },
+          "sourceRanges": [
+            [
+              0,
+              15
+            ]
+          ],
+          "pinnedSamples": [
+            {
+              "rawRange": [
+                0,
+                15
+              ],
+              "span": [
+                0,
+                16
+              ],
+              "bytesLength": 16,
+              "sha256": "e5042768bc7e74e2deb8596b1ec7330d4e557f985796fb21e0b77ede3aa9d888"
+            }
+          ],
+          "descriptor": {
+            "dialect": "new",
+            "halfIndex": 0,
+            "start": 0,
+            "generation": 2,
+            "remaining": 0,
+            "capacity": 64,
+            "completed": {
+              "from": 0,
+              "to": 64,
+              "count": 64
+            },
+            "ramInterval": {
+              "offset": 0,
+              "length": 64
+            }
+          },
+          "descriptorEvidence": {
+            "regs": {
+              "half": 0,
+              "generation": 2,
+              "remaining": 0,
+              "frame": 19,
+              "trigger": 30
+            },
+            "reads": [
+              {
+                "name": "half",
+                "value": 0
+              },
+              {
+                "name": "generation",
+                "value": 2
+              },
+              {
+                "name": "remaining",
+                "value": 0
+              },
+              {
+                "name": "frame",
+                "value": 19
+              },
+              {
+                "name": "trigger",
+                "value": 30
+              }
+            ],
+            "boot": 1,
+            "tick": 0
+          }
+        },
+        "rawReceipt": {
+          "id": "receipt-1",
+          "kind": "raw-pin",
+          "status": "delivered",
+          "at": 18,
+          "markId": "mark-41",
+          "frameVersion": 19,
+          "strategy": "pin-copy",
+          "note": "屏注 includeRaw：候选原始范围的全分辨副本随注记交付",
+          "deliveries": [
+            {
+              "offset": 0,
+              "span": [
+                0,
+                16
+              ],
+              "length": 16,
+              "sha256": "e5042768bc7e74e2deb8596b1ec7330d4e557f985796fb21e0b77ede3aa9d888",
+              "bytesPreview": [
+                2,
+                4,
+                7,
+                11,
+                29,
+                54,
+                77,
+                33,
+                17,
+                4,
+                9,
+                13,
+                12,
+                7,
+                2,
+                0
+              ]
+            }
+          ],
+          "totalBytes": 16,
+          "leaseId": null,
+          "leaseHeld": false,
+          "gapIds": [],
+          "consents": [],
+          "descriptor": {
+            "dialect": "new",
+            "halfIndex": 0,
+            "start": 0,
+            "generation": 2,
+            "remaining": 0,
+            "capacity": 64,
+            "completed": {
+              "from": 0,
+              "to": 64,
+              "count": 64
+            },
+            "ramInterval": {
+              "offset": 0,
+              "length": 64
+            }
+          },
+          "descriptorReads": null,
+          "telemetryCorrelated": false
+        }
+      }
+    },
+    {
+      "at": 20,
+      "type": "request:live",
+      "output": {
+        "session": {
+          "id": "live",
+          "kind": "live-extension",
+          "at": 20,
+          "observer": "observer",
+          "allowsGap": true,
+          "status": "active",
+          "deliveredFrames": [
+            19
+          ],
+          "consent": {
+            "party": "observer",
+            "acceptsGap": true,
+            "source": "request.live.allowsGap",
+            "at": 20
+          }
+        },
+        "frame": {
+          "version": 19,
+          "window": [
+            0,
+            32
+          ],
+          "range": 2,
+          "trigger": {
+            "index": 30,
+            "relative": 0.9375,
+            "inWindow": true
+          },
+          "buckets": [
+            {
+              "index": 0,
+              "rawRange": [
+                0,
+                7
+              ],
+              "peak": 77
+            },
+            {
+              "index": 1,
+              "rawRange": [
+                8,
+                15
+              ],
+              "peak": 17
+            },
+            {
+              "index": 2,
+              "rawRange": [
+                16,
+                23
+              ],
+              "peak": 0
+            },
+            {
+              "index": 3,
+              "rawRange": [
+                24,
+                31
+              ],
+              "peak": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "at": 22,
+      "type": "event:dma",
+      "output": {
+        "at": 22,
+        "device": "dma",
+        "fields": {
+          "half": 1,
+          "generation": 2,
+          "remaining": 40
+        },
+        "readback": {
+          "half": 1,
+          "generation": 2,
+          "remaining": 40
+        },
+        "descriptor": {
+          "dialect": "new",
+          "halfIndex": 1,
+          "start": 64,
+          "generation": 2,
+          "remaining": 40,
+          "capacity": 64,
+          "completed": {
+            "from": 0,
+            "to": 24,
+            "count": 24
+          },
+          "ramInterval": {
+            "offset": 64,
+            "length": 24
+          }
+        }
+      }
+    },
+    {
+      "at": 26,
+      "type": "event:screen",
+      "output": {
+        "at": 26,
+        "device": "screen",
+        "fields": {
+          "actual": 20
+        },
+        "readbackFrame": 20,
+        "frame": {
+          "version": 20,
+          "window": [
+            64,
+            88
+          ],
+          "range": 2,
+          "trigger": null,
+          "buckets": [
+            {
+              "index": 0,
+              "rawRange": [
+                64,
+                71
+              ],
+              "peak": 31
+            },
+            {
+              "index": 1,
+              "rawRange": [
+                72,
+                79
+              ],
+              "peak": 47
+            },
+            {
+              "index": 2,
+              "rawRange": [
+                80,
+                87
+              ],
+              "peak": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "at": 34,
+      "type": "event:export",
+      "output": {
+        "at": 34,
+        "device": "export",
+        "fields": {
+          "requested": 0,
+          "receivedBytes": 16
+        },
+        "correlatedReceiptId": "receipt-1"
+      }
+    },
+    {
+      "at": 37,
+      "type": "request:take",
+      "output": {
+        "disclosure": {
+          "id": "disclosure-1",
+          "status": "consented",
+          "anchor": 8,
+          "radius": 10,
+          "budget": 70,
+          "plans": {
+            "subrange": {
+              "lockedBytes": 19,
+              "deliveries": [
+                {
+                  "span": [
+                    0,
+                    19
+                  ],
+                  "length": 19
+                }
+              ],
+              "consentKey": "acceptSubset"
+            },
+            "whole": {
+              "lockedBytes": 64,
+              "deliveries": [
+                {
+                  "span": [
+                    0,
+                    64
+                  ],
+                  "length": 64
+                }
+              ],
+              "consentKey": "acceptGap"
+            }
+          }
+        },
+        "receipt": {
+          "id": "receipt-2",
+          "kind": "export",
+          "status": "delivered",
+          "at": 37,
+          "requestId": "take",
+          "markId": "mark-41",
+          "sequence": 41,
+          "frameVersion": 19,
+          "strategy": "subrange",
+          "radius": 10,
+          "anchor": 8,
+          "disclosureId": "disclosure-1",
+          "leaseId": "lease-1",
+          "leaseHeld": false,
+          "deliveries": [
+            {
+              "offset": 0,
+              "span": [
+                0,
+                19
+              ],
+              "length": 19,
+              "sha256": "95b4086ba80cfd2c8aee89733b08f0b754611deb071115bce565cf64859d715e",
+              "bytesPreview": [
+                2,
+                4,
+                7,
+                11,
+                29,
+                54,
+                77,
+                33,
+                17,
+                4,
+                9,
+                13,
+                12,
+                7,
+                2,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "totalBytes": 19,
+          "gapIds": [
+            "gap-1"
+          ],
+          "consents": [
+            {
+              "id": "consent-1-disclosure-1",
+              "disclosureId": "disclosure-1",
+              "at": 37,
+              "for": "acceptSubset",
+              "party": "export",
+              "accepted": true,
+              "source": "contract.export.acceptSubset",
+              "ranges": [
+                [
+                  19,
+                  63
+                ]
+              ],
+              "note": "缺段已说明并经同意后继续"
+            }
+          ],
+          "descriptor": {
+            "dialect": "new",
+            "halfIndex": 0,
+            "start": 0,
+            "generation": 2,
+            "remaining": 0,
+            "capacity": 64,
+            "completed": {
+              "from": 0,
+              "to": 64,
+              "count": 64
+            },
+            "ramInterval": {
+              "offset": 0,
+              "length": 64
+            }
+          },
+          "descriptorEvidence": {
+            "regs": {
+              "half": 1,
+              "generation": 2,
+              "remaining": 40,
+              "frame": 20,
+              "trigger": 30
+            },
+            "reads": [
+              {
+                "name": "half",
+                "value": 1
+              },
+              {
+                "name": "generation",
+                "value": 2
+              },
+              {
+                "name": "remaining",
+                "value": 40
+              },
+              {
+                "name": "frame",
+                "value": 20
+              },
+              {
+                "name": "trigger",
+                "value": 30
+              }
+            ],
+            "boot": 1,
+            "tick": 0
+          },
+          "telemetryCorrelated": false
+        }
+      }
+    },
+    {
+      "at": 41,
+      "type": "event:dma",
+      "output": {
+        "at": 41,
+        "device": "dma",
+        "fields": {
+          "half": 0,
+          "generation": 3,
+          "remaining": 64
+        },
+        "readback": {
+          "half": 0,
+          "generation": 3,
+          "remaining": 64
+        },
+        "descriptor": {
+          "dialect": "new",
+          "halfIndex": 0,
+          "start": 0,
+          "generation": 3,
+          "remaining": 64,
+          "capacity": 64,
+          "completed": {
+            "from": 0,
+            "to": 0,
+            "count": 0
+          },
+          "ramInterval": {
+            "offset": 0,
+            "length": 0
+          }
+        }
+      }
+    }
+  ],
+  "markClaim41": {
+    "markId": "mark-41",
+    "sequence": 41,
+    "at": 18,
+    "scanVersion": {
+      "boundFrame": 19,
+      "touchPixel": 2,
+      "mappedRawCoordinate": 8,
+      "frame": {
+        "version": 19,
+        "at": 0,
+        "window": [
+          0,
+          32
+        ],
+        "range": 2,
+        "trigger": {
+          "index": 30,
+          "relative": 0.9375,
+          "inWindow": true
+        },
+        "touchMapping": {
+          "mode": "closed-boundary-columns",
+          "pixelWidth": 8,
+          "bucketCount": 4
+        },
+        "buckets": [
+          {
+            "index": 0,
+            "rawRange": [
+              0,
+              7
+            ],
+            "min": 2,
+            "max": 77,
+            "avg": 27.125,
+            "peak": 77,
+            "count": 8
+          },
+          {
+            "index": 1,
+            "rawRange": [
+              8,
+              15
+            ],
+            "min": 0,
+            "max": 17,
+            "avg": 8,
+            "peak": 17,
+            "count": 8
+          },
+          {
+            "index": 2,
+            "rawRange": [
+              16,
+              23
+            ],
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "peak": 0,
+            "count": 8
+          },
+          {
+            "index": 3,
+            "rawRange": [
+              24,
+              31
+            ],
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "peak": 0,
+            "count": 8
+          }
+        ]
+      },
+      "evidence": {
+        "boundFrame": 19,
+        "screenTelemetry": [
+          {
+            "at": 12,
+            "fields": {
+              "actual": 19,
+              "requested": 20
+            },
+            "readbackFrame": 19
+          }
+        ],
+        "pendingPage": {
+          "frame": 20,
+          "at": 12
+        },
+        "rule": "触摸绑定其报告携带的扫描帧版本；翻页命令的 requested 版本不得改写该绑定"
+      },
+      "screenTimeline": [
+        {
+          "at": 12,
+          "fields": {
+            "actual": 19,
+            "requested": 20
+          },
+          "readbackFrame": 19
+        },
+        {
+          "at": 26,
+          "fields": {
+            "actual": 20
+          },
+          "readbackFrame": 20
+        }
+      ],
+      "candidateRanges": [
+        [
+          0,
+          7
+        ],
+        [
+          8,
+          15
+        ]
+      ],
+      "authoritativeRanges": [
+        [
+          0,
+          15
+        ]
+      ]
+    },
+    "descriptorAtMark": {
+      "dialect": "new",
+      "halfIndex": 0,
+      "start": 0,
+      "generation": 2,
+      "remaining": 0,
+      "capacity": 64,
+      "completed": {
+        "from": 0,
+        "to": 64,
+        "count": 64
+      },
+      "ramInterval": {
+        "offset": 0,
+        "length": 64
+      }
+    },
+    "descriptorEvidence": {
+      "regs": {
+        "half": 0,
+        "generation": 2,
+        "remaining": 0,
+        "frame": 19,
+        "trigger": 30
+      },
+      "reads": [
+        {
+          "name": "half",
+          "value": 0
+        },
+        {
+          "name": "generation",
+          "value": 2
+        },
+        {
+          "name": "remaining",
+          "value": 0
+        },
+        {
+          "name": "frame",
+          "value": 19
+        },
+        {
+          "name": "trigger",
+          "value": 30
+        }
+      ],
+      "boot": 1,
+      "tick": 0
+    },
+    "exportReceipts": [
+      {
+        "id": "receipt-1",
+        "kind": "raw-pin",
+        "strategy": "pin-copy",
+        "at": 18,
+        "status": "delivered",
+        "leaseHeld": false,
+        "totalBytes": 16,
+        "deliveries": [
+          {
+            "offset": 0,
+            "span": [
+              0,
+              16
+            ],
+            "length": 16,
+            "sha256": "e5042768bc7e74e2deb8596b1ec7330d4e557f985796fb21e0b77ede3aa9d888"
+          }
+        ],
+        "gapIds": [],
+        "consents": []
+      },
+      {
+        "id": "receipt-2",
+        "kind": "export",
+        "strategy": "subrange",
+        "at": 37,
+        "status": "delivered",
+        "leaseHeld": false,
+        "totalBytes": 19,
+        "deliveries": [
+          {
+            "offset": 0,
+            "span": [
+              0,
+              19
+            ],
+            "length": 19,
+            "sha256": "95b4086ba80cfd2c8aee89733b08f0b754611deb071115bce565cf64859d715e"
+          }
+        ],
+        "gapIds": [
+          "gap-1"
+        ],
+        "consents": [
+          {
+            "id": "consent-1-disclosure-1",
+            "for": "acceptSubset",
+            "party": "export",
+            "accepted": true,
+            "source": "contract.export.acceptSubset",
+            "ranges": [
+              [
+                19,
+                63
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "exportTelemetry": [
+      {
+        "at": 34,
+        "device": "export",
+        "fields": {
+          "requested": 0,
+          "receivedBytes": 16
+        },
+        "correlatedReceiptId": "receipt-1"
+      }
+    ],
+    "gaps": [
+      {
+        "id": "gap-1",
+        "channel": "export",
+        "kind": "subset-high-res-prehistory",
+        "range": [
+          19,
+          64
+        ],
+        "status": "accepted-subset-loss",
+        "description": "子范围导出未覆盖的已填充样点 [19,63]，缓冲复用后不可重取",
+        "consentedBy": "consent-1-disclosure-1"
+      }
+    ],
+    "reconciliation": {
+      "authoritativeRanges": [
+        [
+          0,
+          15
+        ]
+      ],
+      "deliveredRanges": [
+        {
+          "receiptId": "receipt-1",
+          "strategy": "pin-copy",
+          "offset": 0,
+          "span": [
+            0,
+            16
+          ],
+          "length": 16,
+          "sha256": "e5042768bc7e74e2deb8596b1ec7330d4e557f985796fb21e0b77ede3aa9d888"
+        },
+        {
+          "receiptId": "receipt-2",
+          "strategy": "subrange",
+          "offset": 0,
+          "span": [
+            0,
+            19
+          ],
+          "length": 19,
+          "sha256": "95b4086ba80cfd2c8aee89733b08f0b754611deb071115bce565cf64859d715e"
+        }
+      ],
+      "rechecks": [
+        {
+          "rawRange": [
+            0,
+            15
+          ],
+          "span": [
+            0,
+            16
+          ],
+          "pinnedSha256": "e5042768bc7e74e2deb8596b1ec7330d4e557f985796fb21e0b77ede3aa9d888",
+          "coveredBy": {
+            "receiptId": "receipt-1",
+            "strategy": "pin-copy",
+            "offset": 0,
+            "length": 16
+          },
+          "byteMatch": true,
+          "shaMatch": true
+        }
+      ],
+      "recheck": {
+        "match": true,
+        "checked": 1
+      },
+      "immutableSource": {
+        "pinnedSamples": [
+          {
+            "rawRange": [
+              0,
+              15
+            ],
+            "bytesLength": 16,
+            "sha256": "e5042768bc7e74e2deb8596b1ec7330d4e557f985796fb21e0b77ede3aa9d888"
+          }
+        ],
+        "ledgerEntries": 1
+      }
+    },
+    "currentBoard": {
+      "boot": 1,
+      "tick": 0,
+      "regs": {
+        "half": 0,
+        "generation": 6,
+        "remaining": 0,
+        "frame": 20,
+        "trigger": 30
+      },
+      "descriptor": {
+        "dialect": "new",
+        "halfIndex": 0,
+        "start": 0,
+        "generation": 6,
+        "remaining": 0,
+        "capacity": 64,
+        "completed": {
+          "from": 0,
+          "to": 64,
+          "count": 64
+        },
+        "ramInterval": {
+          "offset": 0,
+          "length": 64
+        }
+      },
+      "note": "当前描述符可能已属于更新世代；标记范围以历史证据与不可变副本为准"
+    }
+  },
+  "wholeBranch": null,
+  "verification": {
+    "ok": true,
+    "checks": [
+      {
+        "name": "标记 41 已建立且不可变 id 正确",
+        "ok": true,
+        "detail": "mark-41"
+      },
+      {
+        "name": "触摸像素 2 在帧 19 边界上产生两个候选桶",
+        "ok": true,
+        "detail": [
+          [
+            0,
+            7
+          ],
+          [
+            8,
+            15
+          ]
+        ]
+      },
+      {
+        "name": "候选并集保存为原始范围 [0,15]（16 样点）",
+        "ok": true,
+        "detail": [
+          [
+            0,
+            15
+          ]
+        ]
+      },
+      {
+        "name": "触摸绑定扫描版本 19，而非已请求未完成的帧 20",
+        "ok": true,
+        "detail": {
+          "bound": 19,
+          "timeline": [
+            {
+              "at": 12,
+              "fields": {
+                "actual": 19,
+                "requested": 20
+              },
+              "readbackFrame": 19
+            },
+            {
+              "at": 26,
+              "fields": {
+                "actual": 20
+              },
+              "readbackFrame": 20
+            }
+          ]
+        }
+      },
+      {
+        "name": "帧 19 保留量程 2 与相对触发位置 30/32",
+        "ok": true,
+        "detail": {
+          "index": 30,
+          "relative": 0.9375,
+          "inWindow": true
+        }
+      },
+      {
+        "name": "注记来源样点是办理时从板卡真实读取的 16 字节脉冲",
+        "ok": true,
+        "detail": [
+          2,
+          4,
+          7,
+          11,
+          29,
+          54,
+          77,
+          33,
+          17,
+          4,
+          9,
+          13,
+          12,
+          7,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "注记副本与 data/initial.bin 的 RAM 脉冲逐字节一致",
+        "ok": true,
+        "detail": [
+          2,
+          4,
+          7,
+          11,
+          29,
+          54,
+          77,
+          33,
+          17,
+          4,
+          9,
+          13,
+          12,
+          7,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "标记证据包含真实板卡寄存器回读（boot/tick）",
+        "ok": true,
+        "detail": {
+          "boot": 1,
+          "reads": [
+            [
+              "half",
+              0
+            ],
+            [
+              "generation",
+              2
+            ],
+            [
+              "remaining",
+              0
+            ],
+            [
+              "frame",
+              19
+            ],
+            [
+              "trigger",
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "name": "take 出具子范围导出回执 [0,19) 共 19 字节",
+        "ok": true,
+        "detail": {
+          "id": "receipt-2",
+          "totalBytes": 19,
+          "span": [
+            0,
+            19
+          ]
+        }
+      },
+      {
+        "name": "导出回执覆盖并逐字节重查注记来源（sha256 一致）",
+        "ok": true,
+        "detail": [
+          {
+            "rawRange": [
+              0,
+              15
+            ],
+            "span": [
+              0,
+              16
+            ],
+            "pinnedSha256": "e5042768bc7e74e2deb8596b1ec7330d4e557f985796fb21e0b77ede3aa9d888",
+            "coveredBy": {
+              "receiptId": "receipt-1",
+              "strategy": "pin-copy",
+              "offset": 0,
+              "length": 16
+            },
+            "byteMatch": true,
+            "shaMatch": true
+          }
+        ]
+      },
+      {
+        "name": "子范围方案显式登记导出侧高分辨前史缺失 [19,64) 并取得 acceptSubset 同意",
+        "ok": true,
+        "detail": [
+          {
+            "id": "gap-1",
+            "channel": "export",
+            "kind": "subset-high-res-prehistory",
+            "range": [
+              19,
+              64
+            ],
+            "status": "accepted-subset-loss",
+            "description": "子范围导出未覆盖的已填充样点 [19,63]，缓冲复用后不可重取",
+            "consentedBy": "consent-1-disclosure-1"
+          }
+        ]
+      },
+      {
+        "name": "t=34 导出观测 receivedBytes=16 与注记原始副本回执关联",
+        "ok": true,
+        "detail": [
+          {
+            "at": 34,
+            "device": "export",
+            "fields": {
+              "requested": 0,
+              "receivedBytes": 16
+            },
+            "correlatedReceiptId": "receipt-1"
+          }
+        ]
+      },
+      {
+        "name": "时间线末态描述符为新世代 gen3/half0/remaining64（下一触发已取得复用内存）",
+        "ok": true,
+        "detail": {
+          "half": 0,
+          "generation": 3,
+          "remaining": 64,
+          "frame": 20,
+          "trigger": 30
+        }
+      },
+      {
+        "name": "重复办理周期全部重查一致且板卡读回与写入波形一致",
+        "ok": true,
+        "detail": [
+          {
+            "cycle": 1,
+            "generation": 4,
+            "frameVersion": 21,
+            "pixel": 2,
+            "candidates": [
+              [
+                8,
+                15
+              ],
+              [
+                16,
+                23
+              ]
+            ],
+            "markId": "mark-901",
+            "pinnedBytes": 16,
+            "receiptId": "receipt-4",
+            "deliveredBytes": 17,
+            "recheck": {
+              "match": true,
+              "checked": 1
+            },
+            "readbackMatches": true
+          },
+          {
+            "cycle": 2,
+            "generation": 5,
+            "frameVersion": 22,
+            "pixel": 4,
+            "candidates": [
+              [
+                24,
+                31
+              ],
+              [
+                32,
+                39
+              ]
+            ],
+            "markId": "mark-902",
+            "pinnedBytes": 16,
+            "receiptId": "receipt-6",
+            "deliveredBytes": 17,
+            "recheck": {
+              "match": true,
+              "checked": 1
+            },
+            "readbackMatches": true
+          },
+          {
+            "cycle": 3,
+            "generation": 6,
+            "frameVersion": 23,
+            "pixel": 6,
+            "candidates": [
+              [
+                40,
+                47
+              ],
+              [
+                48,
+                55
+              ]
+            ],
+            "markId": "mark-903",
+            "pinnedBytes": 16,
+            "receiptId": "receipt-8",
+            "deliveredBytes": 17,
+            "recheck": {
+              "match": true,
+              "checked": 1
+            },
+            "readbackMatches": true
+          }
+        ]
+      },
+      {
+        "name": "三轮新触发后板卡世代已推进且 RAM 被新波形复用，mark-41 仍可对照原标记重查",
+        "ok": true,
+        "detail": {
+          "regs": {
+            "half": 0,
+            "generation": 6,
+            "remaining": 0,
+            "frame": 20,
+            "trigger": 30
+          },
+          "recheck": {
+            "match": true,
+            "checked": 1
+          }
+        }
+      }
+    ]
+  }
+}

@@ -8,6 +8,9 @@
   "type": "module",
   "scripts": {
     "board": "node bench/board.mjs",
+    "replay": "node bench/replay.mjs",
+    "replay:whole": "node bench/replay.mjs --strategy whole",
+    "serve": "node bench/server.mjs",
     "test": "node --test"
   }
 }
